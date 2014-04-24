@@ -1,0 +1,7 @@
+Welcome to the pyvmomi wiki!
+
+* Supported Python versions:
+** Python 2.6 through 3.3 are part of official testing.
+
+* What is [[VMOMI]]?
+* IRC channels on [freenode irc](http://webchat.freenode.net/?channels=#pyvmomi,#pyvmomi-dev): #pyvmomi for people using the library and #pyvmomi-dev for developers interested in contributing to the library or its samples.
