@@ -1,1 +1,1 @@
-* [Contributions](https://github.com/vmware/pyvmomi/wiki/Contributions)
+* [Standards for Contributions](https://github.com/vmware/pyvmomi/wiki/Contributions)
